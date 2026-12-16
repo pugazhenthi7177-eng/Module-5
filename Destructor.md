@@ -21,9 +21,31 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+
+
+[Question-2.py](Question-2.py)
+
+```python
+class Demo:
+    def __init__(self):
+        self.status = "Alive"
+        print("Object status:", self.status)
+
+    def __del__(self):
+        print("Object is being destroyed")
+
+
+obj = Demo()
+del obj
+```
 
 ## 🧪 Output
 
+
+![Question-2 Output](screenshots/Question-2.png)
+
 ## Result
 
+
+
+Thus, the Python program was written, executed, and the output was verified successfully.
